@@ -1,0 +1,20 @@
+Arduino Smart Glasses for Visually Impaired
+
+## Components
+- Arduino Uno
+- HC-SR04 ultrasonic sensor
+- Vibration motors / buzzer
+- Optional OLED display
+
+## How It Works
+- Ultrasonic sensor detects obstacles
+- Arduino processes distance
+- Alerts user via vibration/buzzer
+
+## Folder Structure
+- src/ → Arduino code
+- circuit/ → Tinkercad schematic
+- docs/ → design and documentation
+
+## Simulation
+Built & tested in Tinkercad Circuits.
